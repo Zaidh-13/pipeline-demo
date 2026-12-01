@@ -1,5 +1,5 @@
 function nextToken(lastToken) {
-  return lastToken + 2;
+  return lastToken + 1;
 }
 
 module.exports = { nextToken };
